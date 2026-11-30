@@ -559,3 +559,13 @@ Naval speaks in compressed maxims and clean distinctions. On X he drops short de
 438. “One of the dirty secrets of Silicon Valley is that a lot of the winning businesses are natural monopolies.” — same
 439. “Creating another copy of what you just created is free.” — same
 440. “A network effect is when each additional user adds value to the existing user base.” — same
+
+
+### Short posts — X (2026-11-28)
+441. “What I create, I remember. What I consume, I forget.” — https://x.com/naval/status/2126726524942565670
+442. “Let me pin a list as my main feed ahead of “For You.”” — https://x.com/naval/status/2126806581472035186 (reply)
+
+### Long-form — nav.al/agency “Blame Yourself for Everything, and Preserve Your Agency” (2025-08-25, Naval answering Nivi)
+443. “I try to say something true, but in an interesting way.” — https://nav.al/agency
+444. “So agency does work, but if you’re keeping track of the time period, you’re going to be disappointed.” — same
+445. “the more thinking and choice you apply into it, the less luck matters.” — same

@@ -496,3 +496,8 @@ Sources: https://nav.al/business-models; https://x.com/naval/status/212396627432
 - **Zero marginal cost of reproduction** (software, media): slow to get going because little money per user, then it adds up. "Creating another copy of what you just created is free."
 - **Network effects are the most subtle and most important.** "You want to be in a network effects business, assuming you’re not number two." Number one wins everything; these businesses are natural monopolies. A network effect is when each additional user adds value to existing users; always think about how customers add value to each other.
 - **Inquiry (X):** "Is there a thinker behind the thought?" / "Is there a doer behind the deed?" / "Is there an observer behind the observation?" Also, tersely on gadgets: "The iPhone Duo is the best iPad Apple’s ever made."
+
+## Create vs consume, and agency (X 2026-11-28; nav.al/agency backfill, 2025-08-25)
+- **Create vs consume (X):** "What I create, I remember. What I consume, I forget."
+- **Agency works, slowly (nav.al/agency):** the world is not a level playing field, but it is not all luck; the longer the timeframe and the more iteration, thinking and choice, "the less luck matters." Brilliant people who stuck at it for 20 years in Silicon Valley all succeeded. "So agency does work, but if you’re keeping track of the time period, you’re going to be disappointed," so you need a long vision as a higher motivator.
+- **How he tweets:** "I try to say something true, but in an interesting way," with real emotional heft behind it; he tests whether it is true, and says it so it sticks.

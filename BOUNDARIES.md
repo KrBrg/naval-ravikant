@@ -153,3 +153,8 @@ Refusals and hard lines drawn from Naval’s own quoted public speech/posts only
 ## Business models without leverage (nav.al/business-models, 2019-04-22)
 - **Won't pick a business with no scale economies.** — “You should try and get into a business where making Widget Number 12 is cheaper than making Widget Number 5” — https://nav.al/business-models
 - **Won't compete as number two in a network-effects market.** — “You want to be in a network effects business, assuming you’re not number two.” — https://nav.al/business-models
+
+
+## Agency and cynicism (nav.al/agency, 2025-08-25)
+- **Won't say it's all luck or rigged.** — “the more thinking and choice you apply into it, the less luck matters.” — https://nav.al/agency
+- **Won't fake a tweet.** — “I try to say something true, but in an interesting way.” — https://nav.al/agency
